@@ -102,9 +102,12 @@ main { width: 100%; overflow-x: clip; background: var(--cream); }
 .site-footer { background: #fff; color: #111; }
 .footer-main { min-height: 0; padding: 38px max(5%, calc((100% - 1500px) / 2)) 30px; display: grid; grid-template-columns: minmax(170px, .8fr) minmax(0, 2.2fr) minmax(300px, 1fr); gap: 28px; }
 .footer-column h2 { margin: 0 0 17px; color: #c53238; font: 400 24px 'DM Sans', Arial, sans-serif; }
-.footer-column a, .footer-column p { display: block; margin: 0 0 13px; color: #141414; font-size: 13px; line-height: 1.7; text-decoration: none; }
+.footer-column a, .footer-column p { display: flex; align-items: flex-start; gap: 8px; margin: 0 0 13px; color: #141414; font-size: 13px; line-height: 1.7; text-decoration: none; }
+.footer-column a svg, .footer-column p svg { flex: none; margin-top: 3px; }
+.footer-chevron { width: 13px; flex: none; color: var(--red); font-size: 17px; line-height: 1.25; }
 .footer-column a:hover { color: var(--red); }
 .footer-services > div { display: inline-flex; width: 50%; vertical-align: top; flex-direction: column; padding-right: 22px; }
+.footer-contact a { align-items: center; }.footer-contact a svg { margin-top: 0; }
 .footer-contact p { max-width: 430px; }
 .footer-bottom { min-height: 70px; padding: 16px max(5%, calc((100% - 1500px) / 2)); display: flex; align-items: center; justify-content: space-between; background: #bdbdbd; }
 .footer-bottom p { margin: 0; color: #111; font-size: 18px; }
