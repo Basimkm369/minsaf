@@ -2,7 +2,7 @@ export default function Contact() {
   return (
     <section className="contact-section" id="contact">
       <div className="contact-form-wrap">
-        <h2>Letâ€™s Get In Touch</h2>
+        <h2>Let's Get In Touch</h2>
         <form className="contact-form" onSubmit={(event) => event.preventDefault()}>
           <label>Your Name<input name="name" placeholder="Your Name" required /></label>
           <label>Your Email ID<input name="email" type="email" placeholder="Your Email ID" required /></label>
