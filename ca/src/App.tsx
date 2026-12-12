@@ -13,12 +13,6 @@ const links = [
   { label: 'Contact us' },
 ] 
 
-const partners = [
-  { name: 'CA Arpit', role: 'Partner', position: '22% center' },
-  { name: 'CA Mukesh', role: 'Partner', position: '52% center' },
-  { name: 'CA Puja', role: 'Partner', position: '78% center' },
-]
-
 const services = [
   { title: 'Audit and Assurance Services', text: 'We offer comprehensive Audit and Assurance Services aimed at enhancing the credibility of financial information', icon: ShieldCheck },
   { title: 'Risk Advisory Services', text: 'Our Risk Advisory Services are designed to help organizations proactively identify, assess and manage risk.', icon: BriefcaseBusiness },
@@ -67,9 +61,6 @@ function App() {
             <button className="hero-contact-secondary" type="button" onClick={() => setQuoteOpen(true)}>Get a Quote</button>
           </div>
         </div>
-        <div className="hero-image-wrap">
-          <div className="hero-image" role="img" aria-label="Finance professional reviewing business documents" />
-        </div>
       </section>
 
       <section className="services" id="services">
@@ -84,15 +75,6 @@ function App() {
         </div>
       </section>
 
-      <section className="partners" aria-labelledby="partners-title">
-        <div className="partners-heading"><h2 id="partners-title">OUR PARTNERS</h2><p>WE ARE HERE TO GET YOU COVERED</p></div>
-        <div className="partners-grid">
-          {partners.map((partner) => <article className="partner-card" key={partner.name}>
-            <div className="partner-photo" role="img" aria-label={`${partner.name}, ${partner.role}`} style={{ backgroundPosition: partner.position }} />
-            <h3>{partner.name}</h3><p>{partner.role}</p>
-          </article>)}
-        </div>
-      </section>
       <section className="contact-section" id="contact">
         <div className="contact-form-wrap">
           <h2>Let’s Get In Touch</h2>
@@ -112,7 +94,7 @@ function App() {
           <div className="footer-column footer-services"><h2>Our Services</h2><div><a href="#services">‹　Audit and Assurance Services</a><a href="#services">‹　Risk Advisory Services</a><a href="#services">‹　Direct Taxation Services</a><a href="#services">‹　GST Advisory Services</a><a href="#services">‹　Corporate Tax Advisory Services</a></div><div><a href="#services">‹　Corporate Law & Related Matters</a><a href="#services">‹　Transaction Advisory Services</a><a href="#services">‹　Business Process Outsourcing (BPO) Services</a><a href="#services">‹　Virtual CFO & Strategic Financial Advisory</a><a href="#services">‹　Business Valuation Services</a></div></div>
           <div className="footer-column footer-contact"><h2>Contact Us</h2><a href="tel:01414072000">☎　0141-4072000</a><a href="mailto:caportal@sagipl.com">✉　caportal@sagipl.com</a><p>⌖　B-9, Second Floor, Mahalaxmi Nagar, Behind WTP South Block, Malviya Nagar, Jaipur - 302017 (Raj.)</p></div>
         </div>
-        <div className="footer-bottom"><p>© 2025 <strong>Chartered Accountants.</strong> All Rights Reserved</p><span aria-label="Visitor count">00960</span></div>
+        <div className="footer-bottom"><p>© 2026 <strong>Chartered Accountants.</strong> All Rights Reserved</p></div>
       </footer>
       {quoteOpen && <div className="quote-overlay" onMouseDown={(event) => { if (event.target === event.currentTarget) setQuoteOpen(false) }}>
         <section className="quote-modal" role="dialog" aria-modal="true" aria-labelledby="quote-title">
